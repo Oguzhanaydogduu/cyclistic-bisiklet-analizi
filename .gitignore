@@ -1,0 +1,35 @@
+# --- Gizli bilgiler (API anahtarı, şifre, token) ---
+.env
+.env.*
+!.env.example
+*.env
+secrets.*
+credentials*.json
+config.local.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# --- İşletim sistemi ve editör dosyaları ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+~$*
+
+# --- SQL Server ---
+*.bak
+*.mdf
+*.ldf
+
+# --- Power BI ---
+*.pbix.tmp
+.pbi/localSettings.json
+.pbi/cache.abf
+
+# --- Ham Divvy verisi (~1 GB, GitHub'a yüklenmez; kaynak README'de) ---
+*-divvy-tripdata.csv
+*-divvy-tripdata.zip
